@@ -2,6 +2,17 @@ from html import escape
 import re
 from urllib.parse import parse_qs, urlparse
 
+topic_metadata = [
+    ("auto_model", "Automotive data &amp; analysis"),
+    ("dyna_ctrl", "Dynamics &amp; Control"),
+    ("auto_robo", "Automotive robotics"),
+    ("aero", "Aeromodelling"),
+    ("electronics", "Electronics"),
+    ("3dmodel", "3D Modelling and Animation"),
+    ("automation", "Automation"),
+    ("activity", "Activity"),
+]
+
 start = """<!doctype html>
 <html lang="en">
 <head>
@@ -43,16 +54,6 @@ about_section = """<section class="intro" id="top">
 </section>
 <hr class="topic-divider" />
 """
-
-topic_metadata = [
-    ("auto_model", "Automotive data &amp; analysis"),
-    ("auto_robo", "Automotive robotics"),
-    ("aero", "Aeromodelling"),
-    ("electronics", "Electronics"),
-    ("3dmodel", "3D Modelling and Animation"),
-    ("automation", "Automation"),
-    ("activity", "Activity"),
-]
 
 end = """</body>
 </html>

@@ -8,12 +8,11 @@ datas = [[]]
 # tb3 ppt
 # fun section background
 
-# page 1 - Automomtive data and modelling
-ttl = "Vehicle Data logging"
+# page 1 - Automomotive data and modelling
+ttl = "Vehicle data logging"
 dt = "Log GPS, IMU, CAN, and much more"
 lns = ["https://www.youtube.com/embed/qLKWpdkve9A?si=VJ3Hot0MCEpfxEgo"]
-info = """With the goal of collecting data from a vehicle during track days and AutoX events, I designed and built a datalogger using an ESP32 microcontroller. <br>
-This project has taught me a lot about embedded systems, and the challenges of real-time data collection in a moving vehicle, including PCB design, sensor integration, FreeRTOS, the constraints posed by using microcontrollers in projects of this scale, and much more. <br><br>
+info = """With the goal of collecting data from a vehicle during track days and AutoX events, I designed and built a datalogger using an ESP32-C6 microcontroller. <br>
 The logger supports the following:
 \t\t\t\t\t<ul class="feat">
 \t\t\t\t\t\t<li>GPS (10Hz)</li>
@@ -23,11 +22,65 @@ The logger supports the following:
 \t\t\t\t\t\t<li>TPMS (BLE)</li>
 \t\t\t\t\t\t<li>Power and log from peripheral sensors</li>
 \t\t\t\t\t</ul>
+This project has taught me a lot about embedded systems, and the challenges of real-time data collection in a vehicle, PCB design, sensor integration, FreeRTOS, the constraints posed by using microcontrollers in projects of this scale, and much more.
 """
 bg = "datalogger-nomount-black.mp4"
 datas[0].append([ttl, dt, lns, info, bg])
 
-ttl = "Vehicle Dynamics and Control"
+ttl = "Teaching Assistantship"
+dt = "Automotive Engineering - Clemson University"
+lns = [""]
+info = """Led a complete overhaul of the course's laboratory work, including experiment design, equipment procurement, hardware setup, lab manuals, and in-lab presentations.<br>
+\t\t\t\t\t<ul class="feat">
+\t\t\t\t\t<li>Sensor fundamentals
+\t\t\t\t\t<ul>
+\t\t\t\t\t\t<li>Motion (encoders, potentiometers, LVDTs)</li>
+\t\t\t\t\t\t<li>Acceleration (piezoaccelerometers, DC accelerometers)</li>
+\t\t\t\t\t\t<li>GNSS</li>
+\t\t\t\t\t</ul>
+\t\t\t\t\t</li>
+\t\t\t\t\t<li>Measurement fundamentals 
+\t\t\t\t\t<ul>
+\t\t\t\t\t\t<li>Sampling</li>
+\t\t\t\t\t\t<li>Quantization</li>
+\t\t\t\t\t\t<li>Clipping</li>
+\t\t\t\t\t\t<li>Aliasing</li>
+\t\t\t\t\t\t<li>Noise</li>
+\t\t\t\t\t</ul>
+\t\t\t\t\t</li>
+\t\t\t\t\t<li>System ID of simple systems (simple pendulum)
+\t\t\t\t\t<ul>
+\t\t\t\t\t\t<li>Linear and nonlinear Least Squares</li>
+\t\t\t\t\t\t<li>Error analysis</li>
+\t\t\t\t\t</ul>
+\t\t\t\t\t</li>
+\t\t\t\t\t<li>Vibration &amp; Resonance
+\t\t\t\t\t<ul>
+\t\t\t\t\t\t<li>Free response of a cantilever beam</li>
+\t\t\t\t\t\t<li>Frequency response functions for a cantilever beam</li>
+\t\t\t\t\t</ul>
+\t\t\t\t\t</li>
+\t\t\t\t\t<li>Modal analysis of a flat beam using impact hammers and Siemens Testlab</li>
+\t\t\t\t\t<li>Vehicle characterization
+\t\t\t\t\t<ul>
+\t\t\t\t\t\t<li>Ride dynamics (4-post Shaker)</li>
+\t\t\t\t\t\t<li>EV characterization (Chassis dynamometer)</li>
+\t\t\t\t\t\t<li>Handling dynamics (slalom, skidpad, braking, and sine-sweeps)</li>
+\t\t\t\t\t</ul>
+\t\t\t\t\t</li>
+</ul>"""
+bg = "IS300_drifting.mp4"
+datas[-1].append([ttl, dt, lns, info, bg])
+
+ttl = "Vehicle data logging (older)"
+dt = "Data collection during AutoX events"
+lns = [""]
+info = """As a challenge, I engineered a datalogger for my car to collect inertial and GPS data while participating in AutoX events.<br>The result was this ESP32-based device, for which more information can be found on <a style="color:grey" href="https://github.com/TanmayChhatbar/car_datalogger" target="_blank"><u>GitHub</u></a>.<br><br><u>TTGO TS 1.4</u> ESP32-based board, with built-in <u>MPU9250 IMU</u> and a microSD card reader, was used.<br><u>Adafruit Ultimate GPS</u> module is used to get GPS data.<br>Inertial data is collected at around 300Hz, GPS data is collected at 5Hz."""
+bg = "datalogger2.2_fr.mp4"
+datas[-1].append([ttl, dt, lns, info, bg])
+
+# page 2 - dynamics and control
+ttl = "Nonlinear Planar Dynamics"
 dt = "Autonomous Drift Control"
 lns = ["https://www.youtube.com/embed/29gUpRrnJ5A?si=zav9KWwZAjjTpLzN"]
 info = """An intermediate milestone to the goal of autonomous drift control in the real world, this highlights the nonlinear modeling of a 4-wheeled car in C++, interfacing with ROS2 for visualization, and eventually control.<br>
@@ -40,7 +93,7 @@ info = """An intermediate milestone to the goal of autonomous drift control in t
 \t\t\t\t\t\t<li>Optional visualization and joystick control using ROS2</li>
 \t\t\t\t\t</ul>"""
 bg = "IS300_drifting.mp4"
-datas[-1].append([ttl, dt, lns, info, bg])
+datas.append([[ttl, dt, lns, info, bg]])
 
 ttl = "Multi-wheeled vehicle modelling"
 dt = "Deep Orange 13-14 - Clemson University"
@@ -83,14 +136,7 @@ info = """A fully configurable simplified tractor-trailer model was created. For
 bg = "tractor_trailer.mp4"
 datas[-1].append([ttl, dt, lns, info, bg])
 
-ttl = "Vehicle datalogger"
-dt = "Data collection during AutoX events"
-lns = [""]
-info = """As a challenge, I engineered a datalogger for my car to collect inertial and GPS data while participating in AutoX events.<br>The result was this ESP32-based device, for which more information can be found on <a style="color:grey" href="https://github.com/TanmayChhatbar/car_datalogger" target="_blank"><u>GitHub</u></a>.<br><br><u>TTGO TS 1.4</u> ESP32-based board, with built-in <u>MPU9250 IMU</u> and a microSD card reader, was used.<br><u>Adafruit Ultimate GPS</u> module is used to get GPS data.<br>Inertial data is collected at around 300Hz, GPS data is collected at 5Hz."""
-bg = "datalogger2.2_fr.mp4"
-datas[-1].append([ttl, dt, lns, info, bg])
-
-# page 2 - automotive robotics
+# page 3 - automotive robotics
 ttl = "Autonomous robot"
 dt = "Clemson University - International Center of Automotive Research"
 lns = ["https://www.youtube.com/embed/YXchdEtqzsE"]
@@ -121,7 +167,7 @@ info = "For our undergraduate project, we decided to design and fabricate a <u>b
 bg = "r6_rev.mp4"
 datas[-1].append([ttl, dt, lns, info, bg])
 
-# page 3 - aero
+# page 4 - aero
 ttl = "Boeing Aeromodelling 2019-20 - IIT Kharagpur"
 dt = "Finishing 3<sup>rd</sup> place overall"
 lns = ["https://www.youtube.com/embed/G851yVFitqQ", "https://www.youtube.com/embed/twtrokqZ5k0"]
@@ -158,7 +204,7 @@ info = "It's a pleasure to watch an aircraft tumble and roll and loop as much as
 bg = "ft.mp4"
 datas[-1].append([ttl, dt, lns, info, bg])
 
-# page 4 - Electronics
+# page 5 - Electronics
 ttl = "i1Pro 3 automated plotter"
 dt = "Designed, manufactured and programmed by self"
 lns = ["https://www.youtube.com/embed/pWplQDCc0bk"]
@@ -173,7 +219,7 @@ info = """Expenditure on education and improvement is okay, buying frivolous obj
 bg = "smartwatch.mp4"
 datas[-1].append([ttl, dt, lns, info, bg])
 
-# page 5 - 3D Modelling and animation
+# page 6 - 3D Modelling and animation
 ttl = "Project render - Car"
 dt = "In learning Blender modelling software"
 lns = ["https://www.youtube.com/embed/FBkQdyRUgO4"]
@@ -195,7 +241,7 @@ info = "Using Python scripting inside Blender, I import g-code generated by a sl
 bg = "3d_printer.mp4"
 datas[-1].append([ttl, dt, lns, info, bg])
 
-# page 6 - Automation
+# page 7 - Automation
 ttl = "Industry robotics"
 dt = "Stagnation isn't good for mind or business"
 info = """During my undergraduate studies, I designed and manufactured multiple automation solutions and miscellaneous devices for streamlining workflow in processing of potato starch, soaps and detergents. for use in a factory.<br>These include:
@@ -226,7 +272,6 @@ lns = [""]
 bg = "coding.mp4"
 datas[-1].append([ttl, dt, lns, info, bg])
 
-
 ttl = "Home Automation"
 dt = "Stagnation isn't good at home either"
 info = "Who likes to stand up and walk over to the switch board to turn the lights on?<br>Who enjoys trying to find the AC remote when it's really hot and you're desperate to be lazy?"
@@ -234,7 +279,7 @@ lns = ["https://www.youtube.com/embed/3ymYBt0vYeg","https://www.youtube.com/embe
 bg = "loading.mp4"
 datas[-1].append([ttl, dt, lns, info, bg])
 
-# page 7 - fun/motorsports/sports
+# page 8 - fun/motorsports/sports
 ttl = "What is fun, motivates you"
 dt = "What is love, baby"
 info = "Don't hurt me, don't hurt me, no more!"

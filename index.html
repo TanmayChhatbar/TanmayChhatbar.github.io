@@ -45,14 +45,13 @@
                         <source src="media/datalogger-nomount-black.mp4" type="video/mp4" />
                     </video>
                     <div class="preview-copy">
-                        <h1>Vehicle Data logging</h1>
+                        <h1>Vehicle data logging</h1>
                         <h3>Log GPS, IMU, CAN, and much more</h3>
                     </div>
-                    <img class="preview-thumbnail" src="https://img.youtube.com/vi/qLKWpdkve9A/hqdefault.jpg" alt="YouTube thumbnail for Vehicle Data logging" loading="lazy" />
+                    <img class="preview-thumbnail" src="https://img.youtube.com/vi/qLKWpdkve9A/hqdefault.jpg" alt="YouTube thumbnail for Vehicle data logging" loading="lazy" />
                 </summary>
                 <div class="project-details">
-                    <div class="info">With the goal of collecting data from a vehicle during track days and AutoX events, I designed and built a datalogger using an ESP32 microcontroller. <br>
-This project has taught me a lot about embedded systems, and the challenges of real-time data collection in a moving vehicle, including PCB design, sensor integration, FreeRTOS, the constraints posed by using microcontrollers in projects of this scale, and much more. <br><br>
+                    <div class="info">With the goal of collecting data from a vehicle during track days and AutoX events, I designed and built a datalogger using an ESP32-C6 microcontroller. <br>
 The logger supports the following:
 					<ul class="feat">
 						<li>GPS (10Hz)</li>
@@ -61,12 +60,89 @@ The logger supports the following:
 						<li>OBD requests over CAN</li>
 						<li>TPMS (BLE)</li>
 						<li>Power and log from peripheral sensors</li>
-					</ul></div>
-                    <div class="project-video-links"><a class="project-video-link" href="https://www.youtube.com/watch?v=qLKWpdkve9A" target="_blank" rel="noopener noreferrer" aria-label="Watch Vehicle Data logging video 1 on YouTube">
-                            <img src="https://img.youtube.com/vi/qLKWpdkve9A/hqdefault.jpg" alt="YouTube thumbnail for Vehicle Data logging" loading="lazy" />
+					</ul>
+This project has taught me a lot about embedded systems, and the challenges of real-time data collection in a vehicle, PCB design, sensor integration, FreeRTOS, the constraints posed by using microcontrollers in projects of this scale, and much more.</div>
+                    <div class="project-video-links"><a class="project-video-link" href="https://www.youtube.com/watch?v=qLKWpdkve9A" target="_blank" rel="noopener noreferrer" aria-label="Watch Vehicle data logging video 1 on YouTube">
+                            <img src="https://img.youtube.com/vi/qLKWpdkve9A/hqdefault.jpg" alt="YouTube thumbnail for Vehicle data logging" loading="lazy" />
                         </a></div>
                 </div>
             </details>
+            <details class="project-card">
+                <summary class="card-preview">
+                    <video class="bg-video" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
+                        <source src="media/IS300_drifting.mp4" type="video/mp4" />
+                    </video>
+                    <div class="preview-copy">
+                        <h1>Teaching Assistantship</h1>
+                        <h3>Automotive Engineering - Clemson University</h3>
+                    </div>
+                    <div class="preview-thumbnail preview-placeholder">Coming soon</div>
+                </summary>
+                <div class="project-details">
+                    <div class="info">Led a complete overhaul of the course's laboratory work, including experiment design, equipment procurement, hardware setup, lab manuals, and in-lab presentations.<br>
+					<ul class="feat">
+					<li>Sensor fundamentals
+					<ul>
+						<li>Motion (encoders, potentiometers, LVDTs)</li>
+						<li>Acceleration (piezoaccelerometers, DC accelerometers)</li>
+						<li>GNSS</li>
+					</ul>
+					</li>
+					<li>Measurement fundamentals
+					<ul>
+						<li>Sampling</li>
+						<li>Quantization</li>
+						<li>Clipping</li>
+						<li>Aliasing</li>
+						<li>Noise</li>
+					</ul>
+					</li>
+					<li>System ID of simple systems (simple pendulum)
+					<ul>
+						<li>Linear and nonlinear Least Squares</li>
+						<li>Error analysis</li>
+					</ul>
+					</li>
+					<li>Vibration &amp; Resonance
+					<ul>
+						<li>Free response of a cantilever beam</li>
+						<li>Frequency response functions for a cantilever beam</li>
+					</ul>
+					</li>
+					<li>Modal analysis of a flat beam using impact hammers and Siemens Testlab</li>
+					<li>Vehicle characterization
+					<ul>
+						<li>Ride dynamics (4-post Shaker)</li>
+						<li>EV characterization (Chassis dynamometer)</li>
+						<li>Handling dynamics (slalom, skidpad, braking, and sine-sweeps)</li>
+					</ul>
+					</li>
+</ul></div>
+
+                </div>
+            </details>
+            <details class="project-card">
+                <summary class="card-preview">
+                    <video class="bg-video" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
+                        <source src="media/datalogger2.2_fr.mp4" type="video/mp4" />
+                    </video>
+                    <div class="preview-copy">
+                        <h1>Vehicle data logging (older)</h1>
+                        <h3>Data collection during AutoX events</h3>
+                    </div>
+                    <div class="preview-thumbnail preview-placeholder">Coming soon</div>
+                </summary>
+                <div class="project-details">
+                    <div class="info">As a challenge, I engineered a datalogger for my car to collect inertial and GPS data while participating in AutoX events.<br>The result was this ESP32-based device, for which more information can be found on <a style="color:grey" href="https://github.com/TanmayChhatbar/car_datalogger" target="_blank"><u>GitHub</u></a>.<br><br><u>TTGO TS 1.4</u> ESP32-based board, with built-in <u>MPU9250 IMU</u> and a microSD card reader, was used.<br><u>Adafruit Ultimate GPS</u> module is used to get GPS data.<br>Inertial data is collected at around 300Hz, GPS data is collected at 5Hz.</div>
+
+                </div>
+            </details>
+    </div>
+</section>
+<hr class="topic-divider" />
+<section class="topic" id="dyna_ctrl">
+    <h2>Dynamics &amp; Control</h2>
+    <div class="project-grid">
             <details class="project-card">
                 <summary class="card-preview">
                     <video class="bg-video" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
@@ -168,22 +244,6 @@ The logger supports the following:
                     <div class="project-video-links"><a class="project-video-link" href="https://www.youtube.com/watch?v=hhK23FUT47k" target="_blank" rel="noopener noreferrer" aria-label="Watch Tractor-trailer modelling video 1 on YouTube">
                             <img src="https://img.youtube.com/vi/hhK23FUT47k/hqdefault.jpg" alt="YouTube thumbnail for Tractor-trailer modelling" loading="lazy" />
                         </a></div>
-                </div>
-            </details>
-            <details class="project-card">
-                <summary class="card-preview">
-                    <video class="bg-video" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
-                        <source src="media/datalogger2.2_fr.mp4" type="video/mp4" />
-                    </video>
-                    <div class="preview-copy">
-                        <h1>Vehicle datalogger</h1>
-                        <h3>Data collection during AutoX events</h3>
-                    </div>
-                    <div class="preview-thumbnail preview-placeholder">Coming soon</div>
-                </summary>
-                <div class="project-details">
-                    <div class="info">As a challenge, I engineered a datalogger for my car to collect inertial and GPS data while participating in AutoX events.<br>The result was this ESP32-based device, for which more information can be found on <a style="color:grey" href="https://github.com/TanmayChhatbar/car_datalogger" target="_blank"><u>GitHub</u></a>.<br><br><u>TTGO TS 1.4</u> ESP32-based board, with built-in <u>MPU9250 IMU</u> and a microSD card reader, was used.<br><u>Adafruit Ultimate GPS</u> module is used to get GPS data.<br>Inertial data is collected at around 300Hz, GPS data is collected at 5Hz.</div>
-
                 </div>
             </details>
     </div>
