@@ -29,7 +29,7 @@ datas[0].append([ttl, dt, lns, info, bg])
 
 ttl = "Teaching Assistantship"
 dt = "Automotive Engineering - Clemson University"
-lns = [""]
+lns = ["https://www.youtube.com/embed/cgxVsLbCDCE?si=pJWjAm0Z980hHLI-"]
 info = """Led a complete overhaul of the course's laboratory work, including experiment design, equipment procurement, hardware setup, lab manuals, and in-lab presentations.<br>
 \t\t\t\t\t<ul class="feat">
 \t\t\t\t\t<li>Sensor fundamentals
