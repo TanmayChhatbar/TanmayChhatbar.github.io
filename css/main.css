@@ -211,10 +211,12 @@ a:hover {
   opacity: 0.78;
   object-fit: cover;
 }
-.card-preview:hover::before {
+.card-preview:hover::before,
+.project-card[open] > .card-preview::before {
   background: transparent;
 }
-.card-preview:hover .bg-video {
+.card-preview:hover .bg-video,
+.project-card[open] > .card-preview .bg-video {
   opacity: 1;
 }
 .card-preview > :not(.bg-video) {
