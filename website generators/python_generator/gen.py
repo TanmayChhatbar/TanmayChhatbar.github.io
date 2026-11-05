@@ -155,8 +155,8 @@ datas[-1].append([ttl, dt, lns, info, bg])
 
 ttl = "DIY Sim-racing Wheel"
 dt = "Learning PCB Design"
-lns = ["https://www.youtube.com/embed/kYWhkko1ato?si=huBUV1N_IjzV8TW_"]
-info = """I wanted a round steering wheel. I wanted to learn PCB design. The round wheel became the reward.<br>Animation and render in blender"""
+lns = ["https://www.youtube.com/embed/BdjqhUJlRhg?si=2ueX1NoU-lB0aWSx"]
+info = """I wanted a round steering wheel. I wanted to learn PCB design. The round wheel became the reward.<br>Uses an ESP32-S3 Supermini microcontroller and the ESP32-BLE-Gamepad library for communication with the host system, and supports buttons, encoder knobs, joysticks, and RPM feedback with WS2812 LEDs<br>Animation and render in blender"""
 bg = "steering-1080p-net.mp4"
 datas[-1].append([ttl, dt, lns, info, bg])
 
